@@ -43,3 +43,10 @@ Todas as modificações relevantes e entregas do projeto AntiTela serão documen
 - Padronização e renomeação dos arquivos em `docs/` para remoção de acentos e espaços (ex.: `apresentacaoFinalUnidadeI.pdf` e `prototipoAltaFidelidade.pdf`).
 - Atualização do `README.md` com a estrutura completa do repositório, mapa de entregas e distribuição de responsabilidades por atividade.
 - Correções de consistência e alinhamento visual nos documentos `pesquisa.md`, `personas.md`, `requisitos.md` e `justificativas.md`.
+
+## [0.6.0] - [01/12/2026]
+
+### Adicionado
+- Criação e configuração inicial do banco de dados no Firebase para persistência dos dados da aplicação.
+- Integração e conexão do projeto AntiTela com os serviços do Firebase.
+- Execução de testes funcionais e validação do fluxo de leitura, escrita e comunicação com o banco de dados.
