@@ -20,7 +20,7 @@ Projeto acadêmico focado em promover a saúde digital, a higiene do sono e a au
 
 ## 📝 Breve Descrição do Projeto
 
-O **AntiTela** é um aplicativo mobile desenvolvido em **Flutter** que substitui modelos punitivos de controle parental por uma abordagem de autocuidado gamificada. Centrado na figura de um Avatar Âncora que adoece com o excesso de uso do smartphone e se recupera com atividades no mundo real, o app oferece um cronômetro de foco com silenciamento nativo de notificações (*Não Perturbe* do Android), missões offline e um diário de humor pós-tela estritamente privado. A prestação de contas com os responsáveis ocorre de forma transparente por meio de relatórios consolidados em PDF exportados periodicamente, fortalecendo a confiança familiar.
+O AntiTela é um aplicativo mobile desenvolvido em **Flutter** que substitui modelos punitivos de controle parental por uma abordagem de autocuidado gamificada. Centrado na figura de um Avatar Âncora que adoece com o excesso de uso do smartphone e se recupera com atividades no mundo real, o app oferece um cronômetro de foco com silenciamento nativo de notificações (*Não Perturbe* do Android), missões offline e um diário de humor pós-tela estritamente privado. A prestação de contas com os responsáveis ocorre de forma transparente por meio de relatórios consolidados em PDF exportados periodicamente, fortalecendo a confiança familiar.
 
 ---
 
